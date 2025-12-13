@@ -38,8 +38,6 @@ assets/ # Images, icons, and other resources
 git clone https://github.com/Keerthana08Selvaraj/E-Commerce-Responsive-website.git
 
 
-
-
 ---
 ##
 Author
