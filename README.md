@@ -25,11 +25,19 @@ This project focuses on clean UI design, responsive layouts, and basic client-si
 ---
 
 ## 📁 Project Structure
--E-Commerce-Responsive-website
--index.html # Main webpage
--style.css # Styling file
--java.js # JavaScript logic
--assets/ # Images and other resources
+
+- **index.html**
+  - Main webpage of the e-commerce website
+
+- **style.css**
+  - Handles styling, layout, and responsive design
+
+- **java.js**
+  - Contains JavaScript logic for interactivity
+
+- **assets/**
+  - Stores images, icons, and other static resources
+
 
 ---
 
