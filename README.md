@@ -26,10 +26,10 @@ This project focuses on clean UI design, responsive layouts, and basic client-si
 
 ## 📁 Project Structure
 E-Commerce-Responsive-website/
-├── index.html # Main webpage
-├── style.css # Styling file
-├── java.js # JavaScript logic
-└── assets/ # Images and other resources
+index.html # Main webpage
+style.css # Styling file
+java.js # JavaScript logic
+assets/ # Images and other resources
 
 yaml
 Copy code
@@ -52,6 +52,8 @@ Implement user login and authentication
 Integrate backend and database
 
 Add payment gateway simulation
+
+---
 
 👩‍💻 Author
 Keerthana S
