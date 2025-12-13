@@ -45,5 +45,6 @@ This project focuses on clean UI design, responsive layouts, and basic client-si
 1. Clone the repository:
 ```bash
 git clone https://github.com/Keerthana08Selvaraj/E-Commerce-Responsive-website.git
+project link :https://responsive-ecommerce-keerish.netlify.app/
 Open the project folder and run:
 Open index.html in any modern web browser
