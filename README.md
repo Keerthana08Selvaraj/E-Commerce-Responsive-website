@@ -31,9 +31,6 @@ style.css # Styling file
 java.js # JavaScript logic
 assets/ # Images and other resources
 
-yaml
-Copy code
-
 ---
 
 ## ▶️ How to Run the Project
@@ -41,28 +38,4 @@ Copy code
 ```bash
 git clone https://github.com/Keerthana08Selvaraj/E-Commerce-Responsive-website.git
 Open the project folder and run:
-
 Open index.html in any modern web browser
-
-🚀 Future Enhancements
-Add shopping cart functionality
-
-Implement user login and authentication
-
-Integrate backend and database
-
-Add payment gateway simulation
-
----
-
-##👩‍💻 Author
-Keerthana S
-
-Graduate in Electrical and Electronics Engineering
-
-Interested in Java, Salesforce, Web Development, and Embedded Systems
-
-Location: Coimbatore, India
-
-GitHub: https://github.com/Keerthana08Selvaraj
-
