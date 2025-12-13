@@ -23,11 +23,11 @@ The website adapts seamlessly to **desktop, tablet, and mobile devices**, provid
 ---
 
 ## Project Structure
-E-Commerce-Responsive-website/
-├── index.html # Home page
-├── style.css # Styling for the website
-├── java.js # JavaScript functionality
-└── assets/ # Images, icons, and other resources
+E-Commerce-Responsive-website
+index.html # Home page
+style.css # Styling for the website
+java.js # JavaScript functionality
+assets/ # Images, icons, and other resources
 
 
 ---
@@ -37,10 +37,11 @@ E-Commerce-Responsive-website/
 ```bash
 git clone https://github.com/Keerthana08Selvaraj/E-Commerce-Responsive-website.git
 
+
+
+
+---
+
 Author
-
 Keerthana S
-
 Location: Coimbatore, India
-
-GitHub: https://github.com/Keerthana08Selvaraj
